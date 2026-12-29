@@ -26,7 +26,7 @@ export const HERO_CONTENT: HeroContent = {
   subtitle: 'AI & SOFTWARE DEVELOPER',
   headline: 'BUILDING IDEAS INTO REALITY.',
   scrollLabel: 'SCROLL TO EXPLORE',
-  portraitSrc: '/images/himanshu-portrait.jpg',
+  portraitSrc: `${import.meta.env.BASE_URL}images/himanshu-portrait.jpg`,
   portraitAlt: 'Formal portrait of Himanshu Verma, AI & Software Developer',
   actions: [
     {
@@ -51,7 +51,7 @@ export const ABOUT_CONTENT: AboutContent = {
   education: 'B.Tech Student at RJIT, Gwalior.',
   introduction:
     "I'm a technology enthusiast passionate about building meaningful digital experiences and exploring the possibilities of Artificial Intelligence and Software Development.",
-  portraitSrc: '/images/himanshu-about.png',
+  portraitSrc: `${import.meta.env.BASE_URL}images/himanshu-about.png`,
   portraitAlt: 'Himanshu Verma in traditional attire',
   interestsLabel: 'CORE INTERESTS',
   interests: [
@@ -278,7 +278,7 @@ export const CONTACT_CONTENT: ContactContent = {
     'Have an interesting idea, a project opportunity, or simply want to connect? My inbox is always open.',
   email: 'hv35944@gmail.com',
   emailHref: 'mailto:hv35944@gmail.com',
-  resumeHref: '/images/Himanshu_Verma_Resume.pdf',
+  resumeHref: `${import.meta.env.BASE_URL}images/Himanshu_Verma_Resume.pdf`,
   resumeFilename: 'Himanshu_Verma_Resume.pdf',
   socials: [
     {
